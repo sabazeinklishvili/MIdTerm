@@ -1,0 +1,15 @@
+R_DEF: Internal format may change without notice
+local
+drawable sb_bg_minimal
+id sb_button_calculate
+id sb_edit_food
+id sb_edit_rent
+id sb_edit_salary
+id sb_input_fragment_container
+id sb_text_identity
+id sb_text_result
+id sb_text_title
+layout activity_main
+layout fragment_input
+layout fragment_result
+string app_name
